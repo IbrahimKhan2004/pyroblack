@@ -254,7 +254,7 @@ class SaveFile:
             if is_bot:
                 rate_limit = _env_int("PYROBLACK_UPLOAD_RATE_BOT", 32)
                 pool_size = min(
-                    _env_int("PYROBLACK_UPLOAD_POOL_BOT", 8), POOL_SIZE, pool_cap
+                    _env_int("PYROBLACK_UPLOAD_POOL_BOT", 4), POOL_SIZE, pool_cap
                 )
             elif is_premium:
                 rate_limit = _env_int("PYROBLACK_UPLOAD_RATE_PREMIUM", 300)
