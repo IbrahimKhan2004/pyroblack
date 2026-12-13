@@ -291,7 +291,7 @@ class SaveFile:
 
                 _acked = [0]
 
-                n_workers = len(pool) * WORKERS_PER_SESSION
+                n_workers = min(len(pool), pool_size) * WORKERS_PER_SESSION
                 queue = asyncio.Queue(n_workers)
                 budget = ReadAhead(self.read_ahead_slots)
                 workers = [
